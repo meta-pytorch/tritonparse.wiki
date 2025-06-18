@@ -4,7 +4,6 @@
 First, integrate TritonParse with your Triton/PyTorch code to generate trace files:
 
 ```python
-import torch
 # === TritonParse init ===
 import tritonparse.structured_logging
 # Initialize structured logging to capture Triton compilation events
