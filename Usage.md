@@ -59,13 +59,13 @@ Once you load a trace file, you'll see the main interface with several key compo
 
 **Kernel Overview & Details:**
 
-![Kernel Overview](docs/screenshots/kernel-overview.png)
+![Kernel Overview](https://github.com/pytorch-labs/tritonparse/blob/main/docs/screenshots/kernel-overview.png)
 
 *The main interface showing the kernel list, compilation metadata, call stack, and navigation links to different IR representations.*
 
 **Code Comparison View:**
 
-![Code Comparison](docs/screenshots/code-comparison.png)
+![Code Comparison](https://github.com/pytorch-labs/tritonparse/blob/main/docs/screenshots/code-comparison.png)
 
 *Side-by-side comparison of different IR stages (e.g., TTGIR and PTX) with synchronized line highlighting and interactive navigation.*
 
