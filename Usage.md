@@ -17,7 +17,7 @@ tritonparse.structured_logging.init(log_path)
 
 # === TritonParse parse ===
 import tritonparse.utils
-tritonparse.utils.unified_parse(log_path)
+tritonparse.utils.unified_parse(source=log_path, out="./parsed_output")
 # === TritonParse parse end ===
 ```
 The final .gz files should be in `/tmp/a_temp_hash/` printed in the terminal. 
@@ -34,7 +34,7 @@ WARNING:SourceMapping:No frame_id or frame_compile_id found in the payload.
 tritonparse log file list: /tmp/tmpl1tp9fto/log_file_list.json
 ```
 In our test example, it has two triton kernels: one is a pure triton kernel and the other is a PT2 compiled triton kernel. `TORCHINDUCTOR_FX_GRAPH_CACHE=0 ` is used to disable FX graph cache to let PT2 compiler compile the kernel every time. Otherwise, the final parsed log files will only contain the first triton kernel.
-The final parsed gz files are stored in the `/tmp/tmpl1tp9fto/` directory. The `./logs` directory contains the raw NDJSON logs without source code mapping.
+The final parsed gz files are stored in the `./` directory. The `./logs` directory contains the raw NDJSON logs without source code mapping.
 
 
 ### 2. Analyze with Web Interface
