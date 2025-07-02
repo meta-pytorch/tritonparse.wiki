@@ -20,7 +20,7 @@ import tritonparse.utils
 tritonparse.utils.unified_parse(source=log_path, out="./parsed_output")
 # === TritonParse parse end ===
 ```
-The final .gz files should be in `/tmp/a_temp_hash/` printed in the terminal. 
+The final .gz files should be in `./parsed_output`. 
 See a full example in [`tests/test_add.py`](https://github.com/pytorch-labs/tritonparse/blob/main/tests/test_add.py).
 
 
