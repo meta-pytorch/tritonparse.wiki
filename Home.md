@@ -1,4 +1,4 @@
-
+# Welcome to TritonParse Wiki 🚀
 
 **TritonParse** is a comprehensive visualization and analysis tool for Triton IR files, designed to help developers analyze, debug, and understand Triton kernel compilation processes.
 
