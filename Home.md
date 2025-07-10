@@ -9,32 +9,32 @@
 
 ### 📚 Getting Started
 - **[Installation](01.-Installation)** - Complete setup instructions
-- **[Quick Start Tutorial](Quick-Start-Tutorial)** - Your first TritonParse experience
-- **[System Requirements](System-Requirements)** - Prerequisites and compatibility
+- **[Quick Start Tutorial](#-quick-start)** - Your first TritonParse experience
+- **[System Requirements](01.-Installation#-prerequisites)** - Prerequisites and compatibility
 
 ### 📖 User Guide
 - **[Usage Guide](02.-Usage-Guide)** - Generate traces and analyze kernels
 - **[Web Interface Guide](03.-Web-Interface-Guide)** - Master the visualization interface
-- **[File Formats](File-Formats)** - Understanding input/output formats
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- **[File Formats](02.-Usage-Guide#supported-file-formats)** - Understanding input/output formats
+- **[Troubleshooting](01.-Installation#-troubleshooting)** - Common issues and solutions
 
 ### 🔧 Developer Guide
-- **[Architecture Overview](Architecture-Overview)** - System design and components
-- **[API Reference](API-Reference)** - Python API documentation
-- **[Contributing](Contributing)** - Development setup and guidelines
+- **[Architecture Overview](04.-Developer-Guide#-architecture-overview)** - System design and components
+- **[API Reference](04.-Developer-Guide#-api-reference)** - Python API documentation
+- **[Contributing](04.-Developer-Guide#-contributing-guidelines)** - Development setup and guidelines
 - **[Code Formatting](05.-Code-Formatting)** - Formatting standards and tools
 
 ### 🎓 Advanced Topics
-- **[Source Mapping](Source-Mapping)** - IR stage mapping explained
-- **[Environment Variables](Environment-Variables)** - Configuration options
-- **[Performance Optimization](Performance-Optimization)** - Tips for large traces
-- **[Custom Deployments](Custom-Deployments)** - Self-hosting and customization
+- **[Source Mapping](02.-Usage-Guide#-understanding-the-results)** - IR stage mapping explained
+- **[Environment Variables](01.-Installation#environment-variables)** - Configuration options
+- **[Performance Tips](03.-Web-Interface-Guide#performance-considerations)** - Tips for large traces
+- **[Custom Deployments](04.-Developer-Guide#deployment-options)** - Self-hosting and customization
 
 ### 📝 Examples & Reference
-- **[Basic Examples](Basic-Examples)** - Simple usage scenarios
-- **[Advanced Examples](Advanced-Examples)** - Complex use cases
+- **[Basic Examples](02.-Usage-Guide#example-complete-triton-kernel)** - Simple usage scenarios
+- **[Advanced Examples](02.-Usage-Guide#-advanced-features)** - Complex use cases
 - **[FAQ](06.-FAQ)** - Frequently asked questions
-- **[Glossary](Glossary)** - Technical terms and definitions
+- **[Tech Stack](#-tech-stack)** - Technical terms and definitions
 
 ## 🌟 Key Features
 
@@ -100,7 +100,7 @@ Visit **[https://pytorch-labs.github.io/tritonparse/](https://pytorch-labs.githu
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our [Contributing Guide](Contributing) for details on:
+We welcome contributions! Please see our [Contributing Guide](04.-Developer-Guide#-contributing-guidelines) for details on:
 - Development setup
 - Code formatting standards
 - Pull request process
