@@ -112,4 +112,4 @@ This project is licensed under the BSD-3 License. See the [LICENSE](https://gith
 
 ---
 
-**Note**: This tool is designed for developers working with Triton kernels and GPU computing. Basic familiarity with CUDA, GPU programming concepts, and the Triton language is recommended for effective use. 
+**Note**: This tool is designed for developers working with Triton kernels and GPU computing. Basic familiarity with GPU programming concepts (CUDA for NVIDIA or ROCm/HIP for AMD), and the Triton language is recommended for effective use. 
