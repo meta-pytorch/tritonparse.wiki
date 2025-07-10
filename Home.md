@@ -8,13 +8,13 @@
 ## 🎯 Quick Navigation
 
 ### 📚 Getting Started
-- **[Installation](Installation)** - Complete setup instructions
+- **[Installation](01.-Installation)** - Complete setup instructions
 - **[Quick Start Tutorial](Quick-Start-Tutorial)** - Your first TritonParse experience
 - **[System Requirements](System-Requirements)** - Prerequisites and compatibility
 
 ### 📖 User Guide
-- **[Usage Guide](Usage-Guide)** - Generate traces and analyze kernels
-- **[Web Interface Guide](Web-Interface-Guide)** - Master the visualization interface
+- **[Usage Guide](02.-Usage-Guide)** - Generate traces and analyze kernels
+- **[Web Interface Guide](03.-Web-Interface-Guide)** - Master the visualization interface
 - **[File Formats](File-Formats)** - Understanding input/output formats
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
@@ -22,7 +22,7 @@
 - **[Architecture Overview](Architecture-Overview)** - System design and components
 - **[API Reference](API-Reference)** - Python API documentation
 - **[Contributing](Contributing)** - Development setup and guidelines
-- **[Code Formatting](Code-Formatting)** - Formatting standards and tools
+- **[Code Formatting](05.-Code-Formatting)** - Formatting standards and tools
 
 ### 🎓 Advanced Topics
 - **[Source Mapping](Source-Mapping)** - IR stage mapping explained
@@ -33,7 +33,7 @@
 ### 📝 Examples & Reference
 - **[Basic Examples](Basic-Examples)** - Simple usage scenarios
 - **[Advanced Examples](Advanced-Examples)** - Complex use cases
-- **[FAQ](FAQ)** - Frequently asked questions
+- **[FAQ](06.-FAQ)** - Frequently asked questions
 - **[Glossary](Glossary)** - Technical terms and definitions
 
 ## 🌟 Key Features
