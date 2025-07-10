@@ -1,5 +1,3 @@
-# Usage Guide
-
 This guide walks you through the complete workflow of using TritonParse to analyze Triton kernel compilation processes.
 
 ## 📋 Overview
