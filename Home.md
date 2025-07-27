@@ -43,9 +43,11 @@
 - **Multi-format IR Support** - View TTGIR, TTIR, LLIR, PTX, and AMDGCN
 - **Side-by-side Comparison** - Compare IR stages with synchronized highlighting
 - **Interactive Code Views** - Click-to-highlight corresponding lines
+- **Launch Diff Analysis** - Compare kernel launch events
 
 ### 📊 Structured Logging
 - **Compilation Tracing** - Capture detailed Triton compilation events
+- **Launch Tracing** - Capture detailed kernel launch events
 - **Stack Trace Integration** - Full Python stack traces for debugging
 - **Metadata Extraction** - Comprehensive kernel metadata and statistics
 - **NDJSON Output** - Structured logging format for easy processing
@@ -72,7 +74,7 @@ pip install -e .
 import tritonparse.structured_logging
 
 # Initialize logging
-tritonparse.structured_logging.init("./logs/")
+tritonparse.structured_logging.init("./logs/", launch_trace=True)
 
 # Your Triton/PyTorch code here
 ...
@@ -87,7 +89,7 @@ Visit **[https://pytorch-labs.github.io/tritonparse/](https://pytorch-labs.githu
 
 ## 🛠️ Tech Stack
 
-**Frontend:** React 19, TypeScript, Vite, Tailwind CSS, Monaco Editor
+**Frontend:** React 22, TypeScript, Vite, Tailwind CSS, Monaco Editor
 **Backend:** Python, Triton integration, structured logging
 **Deployment:** GitHub Pages, local development server
 
