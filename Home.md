@@ -3,7 +3,7 @@
 **TritonParse** is a comprehensive visualization and analysis tool for Triton IR files, designed to help developers analyze, debug, and understand Triton kernel compilation processes.
 
 [![License: BSD-3](https://img.shields.io/badge/License-BSD--3-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Deploy-brightgreen)](https://meta-pytorch.github.io/tritonparse/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Deploy-brightgreen)](https://meta-pytorch.org/tritonparse/)
 
 ## 🎯 Quick Navigation
 
@@ -85,7 +85,7 @@ tritonparse.utils.unified_parse(source="./logs/", out="./parsed_output")
 ```
 
 ### 3. Analyze Results
-Visit **[https://meta-pytorch.github.io/tritonparse/](https://meta-pytorch.github.io/tritonparse/)** and load your trace files!
+Visit **[https://meta-pytorch.org/tritonparse/](https://meta-pytorch.org/tritonparse/)** and load your trace files!
 
 ## 🛠️ Tech Stack
 
@@ -95,7 +95,7 @@ Visit **[https://meta-pytorch.github.io/tritonparse/](https://meta-pytorch.githu
 
 ## 🔗 Important Links
 
-- **Live Tool**: [https://meta-pytorch.github.io/tritonparse/](https://meta-pytorch.github.io/tritonparse/)
+- **Live Tool**: [https://meta-pytorch.org/tritonparse/](https://meta-pytorch.org/tritonparse/)
 - **GitHub Repository**: [https://github.com/meta-pytorch/tritonparse](https://github.com/meta-pytorch/tritonparse)
 - **Issues**: [GitHub Issues](https://github.com/meta-pytorch/tritonparse/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/meta-pytorch/tritonparse/discussions)
