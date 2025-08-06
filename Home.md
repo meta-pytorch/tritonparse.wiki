@@ -3,7 +3,7 @@
 **TritonParse** is a comprehensive visualization and analysis tool for Triton IR files, designed to help developers analyze, debug, and understand Triton kernel compilation processes.
 
 [![License: BSD-3](https://img.shields.io/badge/License-BSD--3-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Deploy-brightgreen)](https://pytorch-labs.github.io/tritonparse/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Deploy-brightgreen)](https://meta-pytorch.github.io/tritonparse/)
 
 ## 🎯 Quick Navigation
 
@@ -62,7 +62,7 @@
 ### 1. Installation
 ```bash
 # Clone the repository
-git clone https://github.com/pytorch-labs/tritonparse.git
+git clone https://github.com/meta-pytorch/tritonparse.git
 cd tritonparse
 
 # Install dependencies
@@ -85,7 +85,7 @@ tritonparse.utils.unified_parse(source="./logs/", out="./parsed_output")
 ```
 
 ### 3. Analyze Results
-Visit **[https://pytorch-labs.github.io/tritonparse/](https://pytorch-labs.github.io/tritonparse/)** and load your trace files!
+Visit **[https://meta-pytorch.github.io/tritonparse/](https://meta-pytorch.github.io/tritonparse/)** and load your trace files!
 
 ## 🛠️ Tech Stack
 
@@ -95,10 +95,10 @@ Visit **[https://pytorch-labs.github.io/tritonparse/](https://pytorch-labs.githu
 
 ## 🔗 Important Links
 
-- **Live Tool**: [https://pytorch-labs.github.io/tritonparse/](https://pytorch-labs.github.io/tritonparse/)
-- **GitHub Repository**: [https://github.com/pytorch-labs/tritonparse](https://github.com/pytorch-labs/tritonparse)
-- **Issues**: [GitHub Issues](https://github.com/pytorch-labs/tritonparse/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/pytorch-labs/tritonparse/discussions)
+- **Live Tool**: [https://meta-pytorch.github.io/tritonparse/](https://meta-pytorch.github.io/tritonparse/)
+- **GitHub Repository**: [https://github.com/meta-pytorch/tritonparse](https://github.com/meta-pytorch/tritonparse)
+- **Issues**: [GitHub Issues](https://github.com/meta-pytorch/tritonparse/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/meta-pytorch/tritonparse/discussions)
 
 ## 🤝 Contributing
 
@@ -110,7 +110,7 @@ We welcome contributions! Please see our [Contributing Guide](04.-Developer-Guid
 
 ## 📄 License
 
-This project is licensed under the BSD-3 License. See the [LICENSE](https://github.com/pytorch-labs/tritonparse/blob/main/LICENSE) file for details.
+This project is licensed under the BSD-3 License. See the [LICENSE](https://github.com/meta-pytorch/tritonparse/blob/main/LICENSE) file for details.
 
 ---
 
