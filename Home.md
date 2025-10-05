@@ -15,35 +15,38 @@
 ### 📖 User Guide
 - **[Usage Guide](02.-Usage-Guide)** - Generate traces and analyze kernels
 - **[Web Interface Guide](03.-Web-Interface-Guide)** - Master the visualization interface
+- **[File Diff View](03.-Web-Interface-Guide#-file-diff-view---compare-kernels-across-traces)** - Compare kernels across different traces
+- **[Reproducer](02.-Usage-Guide#-reproducer---generate-standalone-kernel-scripts)** - Generate standalone kernel scripts
 - **[File Formats](02.-Usage-Guide#supported-file-formats)** - Understanding input/output formats
 - **[Troubleshooting](01.-Installation#-troubleshooting)** - Common issues and solutions
 
 ### 🔧 Developer Guide
 - **[Architecture Overview](04.-Developer-Guide#-architecture-overview)** - System design and components
-- **[API Reference](04.-Developer-Guide#-api-reference)** - Python API documentation
 - **[Contributing](04.-Developer-Guide#-contributing-guidelines)** - Development setup and guidelines
 - **[Code Formatting](05.-Code-Formatting)** - Formatting standards and tools
+- **[Testing](04.-Developer-Guide#-testing)** - Test structure and running tests
 
 ### 🎓 Advanced Topics
+- **[IR Code View](03.-Web-Interface-Guide#-ir-code-view-tab)** - Side-by-side IR viewing with mapping
 - **[Source Mapping](02.-Usage-Guide#-understanding-the-results)** - IR stage mapping explained
-- **[Environment Variables](01.-Installation#environment-variables)** - Configuration options
-- **[Performance Tips](03.-Web-Interface-Guide#performance-considerations)** - Tips for large traces
-- **[Custom Deployments](04.-Developer-Guide#deployment-options)** - Self-hosting and customization
+- **[Environment Variables](01.-Installation#useful-environment-variables)** - Configuration options
+- **[Performance Optimization](03.-Web-Interface-Guide#performance-optimization)** - Tips for large traces
 
-### 📝 Examples & Reference
+### 📝 Quick Reference
+- **[FAQ](06.-FAQ)** - Frequently asked questions
 - **[Basic Examples](02.-Usage-Guide#example-complete-triton-kernel)** - Simple usage scenarios
 - **[Advanced Examples](02.-Usage-Guide#-advanced-features)** - Complex use cases
-- **[FAQ](06.-FAQ)** - Frequently asked questions
-- **[Tech Stack](#-tech-stack)** - Technical terms and definitions
+- **[Troubleshooting](01.-Installation#-troubleshooting)** - Common issues and solutions
 
 ## 🌟 Key Features
 
 ### 🔍 Visualization & Analysis
 - **Interactive Kernel Explorer** - Browse kernel information and stack traces
 - **Multi-format IR Support** - View TTGIR, TTIR, LLIR, PTX, and AMDGCN
-- **Side-by-side Comparison** - Compare IR stages with synchronized highlighting
-- **Interactive Code Views** - Click-to-highlight corresponding lines
+- **IR Code View** - Side-by-side IR viewing with synchronized highlighting and line mapping
+- **Interactive Code Views** - Click-to-highlight corresponding lines across IR stages
 - **Launch Diff Analysis** - Compare kernel launch events
+- **File Diff View** - Compare kernels across different trace files side-by-side
 
 ### 📊 Structured Logging
 - **Compilation Tracing** - Capture detailed Triton compilation events
@@ -51,6 +54,12 @@
 - **Stack Trace Integration** - Full Python stack traces for debugging
 - **Metadata Extraction** - Comprehensive kernel metadata and statistics
 - **NDJSON Output** - Structured logging format for easy processing
+
+### 🔧 Reproducer Generation
+- **Standalone Scripts** - Generate self-contained Python scripts to reproduce kernels
+- **Tensor Reconstruction** - Rebuild tensors from statistical data or saved blobs
+- **Template System** - Customize reproducer output with flexible templates
+- **Minimal Dependencies** - Scripts run independently for debugging and testing
 
 ### 🌐 Deployment Options
 - **GitHub Pages** - Ready-to-use online interface
@@ -74,7 +83,7 @@ pip install -e .
 import tritonparse.structured_logging
 
 # Initialize logging
-tritonparse.structured_logging.init("./logs/", launch_trace=True)
+tritonparse.structured_logging.init("./logs/", enable_trace_launch=True)
 
 # Your Triton/PyTorch code here
 ...
@@ -87,13 +96,13 @@ tritonparse.utils.unified_parse(source="./logs/", out="./parsed_output")
 ### 3. Analyze Results
 Visit **[https://meta-pytorch.org/tritonparse/](https://meta-pytorch.org/tritonparse/)** and load your trace files!
 
-## 🛠️ Tech Stack
+### 4. (Optional) Generate Reproducer
+```bash
+# Generate standalone reproducer script
+tritonparse reproduce ./parsed_output/trace.ndjson --line 1 --out-dir repro_output
+```
 
-**Frontend:** React 22, TypeScript, Vite, Tailwind CSS, Monaco Editor
-**Backend:** Python, Triton integration, structured logging
-**Deployment:** GitHub Pages, local development server
-
-## 🔗 Important Links
+##  Important Links
 
 - **Live Tool**: [https://meta-pytorch.org/tritonparse/](https://meta-pytorch.org/tritonparse/)
 - **GitHub Repository**: [https://github.com/meta-pytorch/tritonparse](https://github.com/meta-pytorch/tritonparse)
@@ -102,11 +111,11 @@ Visit **[https://meta-pytorch.org/tritonparse/](https://meta-pytorch.org/tritonp
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our [Contributing Guide](04.-Developer-Guide#-contributing-guidelines) for details on:
-- Development setup
-- Code formatting standards
-- Pull request process
-- Issue reporting
+We welcome contributions! Please see our **[Contributing Guide](04.-Developer-Guide#-contributing-guidelines)** for details on:
+- Development setup and prerequisites
+- Code formatting standards ([Code Formatting Guide](05.-Code-Formatting))
+- Pull request and code review process
+- Issue reporting guidelines
 
 ## 📄 License
 
