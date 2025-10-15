@@ -99,7 +99,7 @@ Visit **[https://meta-pytorch.org/tritonparse/](https://meta-pytorch.org/tritonp
 ### 4. (Optional) Generate Reproducer
 ```bash
 # Generate standalone reproducer script
-tritonparse reproduce ./parsed_output/trace.ndjson --line 1 --out-dir repro_output
+tritonparseoss reproduce ./parsed_output/trace.ndjson --line 1 --out-dir repro_output
 ```
 
 ##  Important Links
