@@ -16,7 +16,7 @@
 - **[Usage Guide](02.-Usage-Guide)** - Generate traces and analyze kernels
 - **[Web Interface Guide](03.-Web-Interface-Guide)** - Master the visualization interface
 - **[File Diff View](03.-Web-Interface-Guide#-file-diff-view---compare-kernels-across-traces)** - Compare kernels across different traces
-- **[Reproducer](02.-Usage-Guide#-reproducer---generate-standalone-kernel-scripts)** - Generate standalone kernel scripts
+- **[Reproducer Guide](09.-Reproducer-Guide)** - Generate standalone kernel scripts (comprehensive)
 - **[File Formats](02.-Usage-Guide#supported-file-formats)** - Understanding input/output formats
 - **[Troubleshooting](01.-Installation#-troubleshooting)** - Common issues and solutions
 
@@ -29,8 +29,9 @@
 ### 🎓 Advanced Topics
 - **[IR Code View](03.-Web-Interface-Guide#-ir-code-view-tab)** - Side-by-side IR viewing with mapping
 - **[Source Mapping](02.-Usage-Guide#-understanding-the-results)** - IR stage mapping explained
-- **[Environment Variables](01.-Installation#useful-environment-variables)** - Configuration options
-- **[Performance Optimization](03.-Web-Interface-Guide#performance-optimization)** - Tips for large traces
+- **[Environment Variables](07.-Environment-Variables-Reference)** - Complete configuration reference
+- **[Python API Reference](08.-Python-API-Reference)** - Full API documentation
+- **[Performance Optimization](03.-Web-Interface-Guide#-browser--performance)** - Tips for large traces
 
 ### 📝 Quick Reference
 - **[FAQ](06.-FAQ)** - Frequently asked questions
@@ -60,6 +61,7 @@
 - **Tensor Reconstruction** - Rebuild tensors from statistical data or saved blobs
 - **Template System** - Customize reproducer output with flexible templates
 - **Minimal Dependencies** - Scripts run independently for debugging and testing
+- **[Full Reproducer Guide](09.-Reproducer-Guide)** - Comprehensive documentation
 
 ### 🌐 Deployment Options
 - **GitHub Pages** - Ready-to-use online interface
@@ -102,7 +104,9 @@ Visit **[https://meta-pytorch.org/tritonparse/](https://meta-pytorch.org/tritonp
 tritonparseoss reproduce ./parsed_output/trace.ndjson --line 1 --out-dir repro_output
 ```
 
-##  Important Links
+> 💡 **See [Reproducer Guide](09.-Reproducer-Guide)** for comprehensive documentation on reproducer generation.
+
+## 🔗 Important Links
 
 - **Live Tool**: [https://meta-pytorch.org/tritonparse/](https://meta-pytorch.org/tritonparse/)
 - **GitHub Repository**: [https://github.com/meta-pytorch/tritonparse](https://github.com/meta-pytorch/tritonparse)
@@ -123,4 +127,4 @@ This project is licensed under the BSD-3 License. See the [LICENSE](https://gith
 
 ---
 
-**Note**: This tool is designed for developers working with Triton kernels and GPU computing. Basic familiarity with GPU programming concepts (CUDA for NVIDIA or ROCm/HIP for AMD), and the Triton language is recommended for effective use. 
+**Note**: This tool is designed for developers working with Triton kernels and GPU computing. Basic familiarity with GPU programming concepts (CUDA for NVIDIA or ROCm/HIP for AMD), and the Triton language is recommended for effective use.
