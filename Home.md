@@ -91,8 +91,8 @@ tritonparse.structured_logging.init("./logs/", enable_trace_launch=True)
 ...
 
 # Parse logs
-import tritonparse.utils
-tritonparse.utils.unified_parse(source="./logs/", out="./parsed_output")
+import tritonparse.parse.utils
+tritonparse.parse.utils.unified_parse(source="./logs/", out="./parsed_output")
 ```
 
 ### 3. Analyze Results
