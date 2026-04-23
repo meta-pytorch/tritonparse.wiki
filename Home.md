@@ -63,6 +63,12 @@
 - **Minimal Dependencies** - Scripts run independently for debugging and testing
 - **[Full Reproducer Guide](09.-Reproducer-Guide)** - Comprehensive documentation
 
+### 🔬 Diff & Bisect
+- **Compilation Diff** - Compare compilation events within or across trace files
+- **Tensor Value Comparison** - Compare tensor values with configurable tolerance
+- **Triton/LLVM/PyTorch Bisect** - Find regression-causing commits automatically
+- **LLVM Compat Builder** - Build compatibility maps for LLVM bumps with AI-assisted fixes
+
 ### 🌐 Deployment Options
 - **GitHub Pages** - Ready-to-use online interface
 - **Local Development** - Full development environment
