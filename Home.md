@@ -25,6 +25,7 @@
 - **[Contributing](04.-Developer-Guide#-contributing-guidelines)** - Development setup and guidelines
 - **[Code Formatting](05.-Code-Formatting)** - Formatting standards and tools
 - **[Testing](04.-Developer-Guide#-testing)** - Test structure and running tests
+- **[Adding a New Backend](10.-Adding-a-New-Backend)** - Support your hardware backend
 
 ### 🎓 Advanced Topics
 - **[IR Code View](03.-Web-Interface-Guide#-ir-code-view-tab)** - Side-by-side IR viewing with mapping
